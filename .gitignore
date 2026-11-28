@@ -1,0 +1,7 @@
+Objects/
+Listings/
+*.uvguix.*
+*.bak
+JLinkLog.txt
+JLinkSettings.ini
+pemicro_connection_settings.ini
